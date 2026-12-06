@@ -4,7 +4,7 @@ Architecture du code de la branche `feat/mvp-full-flow` ; ce document est mis à
 
 ## Vue d'ensemble
 
-Une application Next.js unique, déployée sur Vercel, sert les pages (mes cours, bibliothèque, jeu, classements) et les routes serveur. Supabase fournit la base Postgres, le stockage des documents et la diffusion temps réel des classements. Les routes serveur sont les seules à parler à l'API Claude et à écrire en base.
+Une application Next.js unique, déployée sur Vercel dans la région de Dublin (`dub1`, `vercel.json`), à côté de la base Supabase en Irlande (`eu-west-1`), sert les pages (mes cours, bibliothèque, jeu, classements) et les routes serveur. Supabase fournit la base Postgres, le stockage des documents et la diffusion temps réel des classements. Les routes serveur sont les seules à parler à l'API Claude et à écrire en base.
 
 ```mermaid
 flowchart LR
